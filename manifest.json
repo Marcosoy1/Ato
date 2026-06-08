@@ -1,0 +1,24 @@
+{
+  "name": "Tennis Comparador ATP",
+  "short_name": "TennisATP",
+  "description": "Compara jugadores de tenis con IA por superficie",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070f07",
+  "theme_color": "#c8f557",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
